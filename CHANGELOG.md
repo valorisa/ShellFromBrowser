@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-12-26
+
+### Changed
+
+- Updated Go dependencies:
+  - `golang.org/x/crypto` to 0.62.0
+  - `github.com/golang-jwt/jwt/v5` to 5.4.0
+  - Updated indirect dependencies: `golang.org/x/net`, `golang.org/x/sys` and `golang.org/x/text`
+
 ## [0.6.0] - 2026-10-26
 
 ### Changed
